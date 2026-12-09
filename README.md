@@ -43,22 +43,17 @@
 
 ---
 
-## Live Demonstration Video
+## Live Demonstration Videos (Play Directly on GitHub)
 
-<p align="center">
-  <a href="https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4">
-    <img src="./docs/assets/thumbnails/privilegeguard-demo-thumb.png" alt="Play PrivilegeGuard PAM Demo Video" width="80%" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4">
-    <img src="./docs/assets/thumbnails/privilegeguard-preview.gif" alt="PrivilegeGuard Preview" width="68%" />
-  </a>
-</p>
+**Full PrivilegeGuard PAM Walkthrough (`4m 14s` · 11 live scenes — Narrated Voiceover & Captions):**
 
-- **Full PrivilegeGuard PAM Walkthrough MP4 (`privilegeguard-pam-demo.mp4` — `4m 14s`, `12.68 MB`, narrated `1920×1080`):** [**Play / Download from Release `v1.0.0`**](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4)
-- **Recruiter Highlight MP4 (`privilegeguard-highlight.mp4` — `54.0s`, `2.90 MB`, narrated):** [**Play / Download from Release `v1.0.0`**](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-highlight.mp4)
-- **Complete Ecosystem Video Gallery (All 4 Projects):** [**Watch on Master Repository (`KD-2004/IdentityForge`)**](https://github.com/KD-2004/IdentityForge#live-demonstration-videos)
+https://github.com/user-attachments/assets/de5fae77-38f2-417f-b586-78e62e9bd695
+
+**Recruiter Highlight (`54.0s`):**
+
+https://github.com/user-attachments/assets/3e6499ec-a35e-473c-a528-ac6749020549
+
+- **Complete Ecosystem Video Gallery (All 4 Projects):** [**Watch Inline on `KD-2004/IdentityForge`**](https://github.com/KD-2004/IdentityForge#live-demonstration-videos) · [**Optional 1080p Archives (`v1.0.0`)**](https://github.com/KD-2004/PrivilegeGuard/releases/tag/v1.0.0)
 
 ---
 
