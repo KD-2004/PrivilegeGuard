@@ -121,6 +121,8 @@ flowchart LR
 ## Author
 
 **Kaushal Dholakiya** · M.Sc. Cyber Security — Manipal University Jaipur · [github.com/KD-2004](https://github.com/KD-2004)
+**Aryan Yadav** · M.Sc. Cyber Security — Manipal University Jaipur · [github.com/ashuu19](https://github.com/ashuu19)
+
 
 
 ---
