@@ -1,0 +1,23 @@
+_meta:
+  type: "internalusers"
+  config_version: 2
+
+admin:
+  hash: "$2a$12$078szpPlOgipZcexJCIKZuewdTvtR0udekrILo59nyD8qVVlBQXfq"
+  reserved: true
+  backend_roles:
+    - "admin"
+  description: "IdentityForge Wazuh Admin"
+
+kibanaserver:
+  hash: "$2a$12$078szpPlOgipZcexJCIKZuewdTvtR0udekrILo59nyD8qVVlBQXfq"
+  reserved: true
+  description: "IdentityForge Wazuh Dashboard Service User"
+
+kibanaro:
+  hash: "$2a$12$078szpPlOgipZcexJCIKZuewdTvtR0udekrILo59nyD8qVVlBQXfq"
+  reserved: false
+  backend_roles:
+    - "kibanauser"
+    - "readall"
+  description: "IdentityForge Read Only User"

@@ -1,0 +1,4 @@
+<decoder name="identityforge-json">
+  <program_name>identityforge</program_name>
+  <plugin_decoder>JSON_Decoder</plugin_decoder>
+</decoder>
