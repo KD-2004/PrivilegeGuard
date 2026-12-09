@@ -54,6 +54,9 @@
   <img src="./docs/assets/thumbnails/privilegeguard-preview.gif" alt="PrivilegeGuard Preview" width="68%" />
 </p>
 
+- **Full PrivilegeGuard PAM Walkthrough MP4 (`privilegeguard-pam-demo.mp4` — `4m 14s`, `12.68 MB`, narrated `1920×1080`):** [**Download from Release `v1.0.0`**](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-pam-demo.mp4)
+- **Recruiter Highlight MP4 (`privilegeguard-highlight.mp4` — `54.0s`, `2.90 MB`, narrated):** [**Download from Release `v1.0.0`**](https://github.com/KD-2004/PrivilegeGuard/releases/download/v1.0.0/privilegeguard-highlight.mp4)
+
 ---
 
 ## Complete Module Matrix (`P01`–`P25`)
