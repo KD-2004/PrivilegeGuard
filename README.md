@@ -121,3 +121,11 @@ flowchart LR
 ## Author
 
 **Kaushal Dholakiya** · M.Sc. Cyber Security — Manipal University Jaipur · [github.com/KD-2004](https://github.com/KD-2004)
+
+
+---
+
+## Contributors
+
+- [Kaushal Dholakiya (@KD-2004)](https://github.com/KD-2004) — Repository owner and project contributor.
+- [@ashuu19](https://github.com/ashuu19) — Project contributor and collaborator in development.
